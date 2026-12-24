@@ -299,8 +299,14 @@
    "active_fids": 236,
    "partial": false,
    "clients": 30
+  },
+  {
+   "date": "2026-12-24",
+   "active_fids": 211,
+   "partial": false,
+   "clients": 29
   }
  ],
  "tracked_from": "2026-11-04",
- "updated_at": "2026-12-23T18:21:05+00:00"
+ "updated_at": "2026-12-24T00:35:04+00:00"
 }
